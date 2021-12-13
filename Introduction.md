@@ -12,6 +12,7 @@ Javascript
 Brains of the application
 
 **What we will cover**
+
 We will cover the following key concepts to help form a solid foundation for your knowledge of React.
 
 * Component-based design
