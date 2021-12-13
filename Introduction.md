@@ -1,4 +1,4 @@
-Welcome to the React Basics wiki!
+**Welcome to the React Basics wiki!**
 
 Now, put your phone on silence, open your mind, and let's get started. 
 Prerequisites
@@ -11,7 +11,7 @@ How you make things pretty
 Javascript
 Brains of the application
 
-What we will cover
+**What we will cover**
 We will cover the following key concepts to help form a solid foundation for your knowledge of React.
 
 * Component-based design
@@ -27,7 +27,7 @@ We will cover the following key concepts to help form a solid foundation for you
 * Build an app together
 
 
-What is React
+**What is React**
 Keeping short and straightforward, React is a library built by Facebook. It essentially wraps your HTML, CSS and JavaScript into one library. 
 
 Visit these links to read/learn more about React
