@@ -29,6 +29,7 @@ We will cover the following key concepts to help form a solid foundation for you
 
 
 **What is React**
+
 Keeping short and straightforward, React is a library built by Facebook. It essentially wraps your HTML, CSS and JavaScript into one library. 
 
 Visit these links to read/learn more about React
